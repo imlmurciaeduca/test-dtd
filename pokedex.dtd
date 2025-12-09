@@ -6,3 +6,7 @@
 <!ELEMENT generacion (#PCDATA)>
 <!ELEMENT ataques (ataque+)>
 <!ELEMENT ataque (#PCDATA)>
+<!ENTITY tipo-fuego "Fuego">
+<!ENTITY tipo-agua "Agua">
+<!ENTITY tipo-planta "Planta">
+<!ENTITY tipo-electrico "Eléctrico">
