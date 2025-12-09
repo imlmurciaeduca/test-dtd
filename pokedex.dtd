@@ -1,0 +1,8 @@
+<!ELEMENT pokedex (pokemon+)>
+<!ELEMENT pokemon (nombre, tipo, subtipo?, generacion, ataques)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT subtipo (#PCDATA)>
+<!ELEMENT generacion (#PCDATA)>
+<!ELEMENT ataques (ataque+)>
+<!ELEMENT ataque (#PCDATA)>
