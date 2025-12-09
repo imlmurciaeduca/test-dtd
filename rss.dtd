@@ -1,0 +1,8 @@
+<!ELEMENT rss (channel)>
+<!ATTLIST rss version CDATA "2.0">
+<!ELEMENT channel (title, link, description, item+)>
+<!ELEMENT item (title, link, description, pubDate)>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT link (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!ELEMENT pubDate (#PCDATA)>
