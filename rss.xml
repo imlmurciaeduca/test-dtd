@@ -9,7 +9,6 @@
             <title>Test de RSS: item</title>
             <link>www.google.es</link>
             <description>Esto es una prueba</description>
-            <pubDate>Tue, 09 Dec 2025 8:00:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
